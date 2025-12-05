@@ -1,0 +1,2310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Road to Full F2P All 5★</title>
+    <style>
+        :root {
+            --bg-gradient-start: #667eea;
+            --bg-gradient-mid: #764ba2;
+            --bg-gradient-end: #f093fb;
+            --bg-gradient-angle: 135deg;
+            
+            --column-1-bg: rgba(255, 255, 255, 0.5);
+            --column-2-bg: rgba(255, 255, 255, 0.5);
+            --column-3-bg: rgba(255, 255, 255, 0.5);
+            --column-4-bg: rgba(255, 255, 255, 0.5);
+            --column-5-bg: rgba(255, 255, 255, 0.5);
+            --column-6-bg: rgba(255, 255, 255, 0.5);
+            --column-7-bg: rgba(255, 255, 255, 0.5);
+            --column-8-bg: rgba(255, 255, 255, 0.5);
+            
+            --fiftyfifty-1-bg: rgba(255, 255, 255, 0.5);
+            --fiftyfifty-2-bg: rgba(255, 255, 255, 0.5);
+            --fiftyfifty-3-bg: rgba(255, 255, 255, 0.5);
+            --fiftyfifty-4-bg: rgba(255, 255, 255, 0.5);
+            --fiftyfifty-5-bg: rgba(255, 255, 255, 0.5);
+            --fiftyfifty-6-bg: rgba(255, 255, 255, 0.5);
+            --fiftyfifty-7-bg: rgba(255, 255, 255, 0.5);
+            --fiftyfifty-8-bg: rgba(255, 255, 255, 0.5);
+            
+            --column-border: #ddd;
+            
+            --header-gradient-start: #667eea;
+            --header-gradient-end: #764ba2;
+            
+            --title-gradient-start: #ff0088;
+            --title-gradient-mid: #ff66b3;
+            --title-gradient-end: #ffffff;
+            
+            --level-1-60-start: #ffd93d;
+            --level-1-60-end: #ffb347;
+            --level-61-70-start: #90ee90;
+            --level-61-70-end: #66cc66;
+            --level-71-80-start: #ffb347;
+            --level-71-80-end: #ff6b6b;
+            --level-81-90-start: #ff6b6b;
+            --level-81-90-end: #ff3838;
+            
+            --theme-mode: light;
+        }
+
+        @font-face {
+            font-family: 'Genshin Impact';
+            src: url(data:font/truetype;charset=utf-8;base64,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LSsAAAABAAAATgBwAAQAAAAAAAIAGAA8AI0AAABzDgwAAAAAAAAACABmAAMAAQQJAAAAaAAAAAMAAQQJAAEAMABoAAMAAQQJAAIADgCYAAMAAQQJAAMATACmAAMAAQQJAAQAMADyAAMAAQQJAAUAegEiAAMAAQQJAAYAKgGcAAMAAQQJAAoAgAHGAFQAeQBwAGUAZgBhAGMAZQAgAKkAIAAoAHkAbwB1AHIAIABjAG8AbQBwAGEAbgB5ACkALgAgADIAMAAyADIALgAgAEEAbABsACAAUgBpAGcAaAB0AHMAIABSAGUAcwBlAHIAdgBlAGQARwBlAG4AcwBoAGkAbgAgAEkAbQBwAGEAYwB0ACAARABSAEkAUAAgAEYATwBOAFQAUgBlAGcAdQBsAGEAcgBHAGUAbgBzAGgAaQBuACAASQBtAHAAYQBjAHQAIABEAFIASQBQACAARgBPAE4AVAA6AFYAZQByAHMAaQBvAG4AIAAxAC4AMAAwADAARwBlAG4AcwBoAGkAbgAgAEkAbQBwAGEAYwB0ACAARABSAEkAUAAgAEYATwBOAFQAVgBlAHIAcwBpAG8AbgAgADEALgAwADAAMAA7AEQAZQBjAGUAbQBiAGUAcgAgADIALAAgADIAMAAyADIAOwBGAG8AbgB0AEMAcgBlAGEAdABvAHIAIAAxADQALgAwAC4AMAAuADIAOAA5ADYAIAA2ADQALQBiAGkAdABHAGUAbgBzAGgAaQBuAEkAbQBwAGEAYwB0AEQAUgBJAFAARgBPAE4AVABUAGgAaQBzACAAZgBvAG4AdAAgAHcAYQBzACAAYwByAGUAYQB0AGUAZAAgAHUAcwBpAG4AZwAgAEYAbwBuAHQAQwByAGUAYQB0AG8AcgAgADEANAAuADAAIABmAHIAbwBtACAASABpAGcAaAAtAEwAbwBnAGkAYwAuAGMAbwBtAAIAAAAAAAD/JwCWAAAAAAAAAAAAAAAAAAAAAAAAAAAATgAAAAMARABFAEYARwBIAEkASgBLAEwATQBOAE8AUABRAFIAUwBUAFUAVgBXAFgAWQBaAFsAXABdACQAJQAmACcAKAApACoAKwAsAC0ALgAvADAAMgAzADQANQA2ADcAOAA5ADoAOwA8AD0AMQDJAGUAzADQAGcA1ABoAQIBAwBiAMoAkABpAHAAdAB5AHwAfgCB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) format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Genshin Impact', 'Arial', sans-serif;
+            background: linear-gradient(var(--bg-gradient-angle), var(--bg-gradient-start) 0%, var(--bg-gradient-mid) 50%, var(--bg-gradient-end) 100%);
+            min-height: 100vh;
+            padding: 20px;
+            overflow-x: auto;
+            transition: background 0.3s ease;
+        }
+
+        body.dark-mode {
+            background: #1a1a1a;
+        }
+
+        .container {
+            max-width: 1800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            color: #ff0088;
+            text-shadow: 
+                2px 2px 4px rgba(0, 0, 0, 0.3),
+                4px 4px 8px rgba(255, 0, 136, 0.4),
+                0 0 20px rgba(255, 255, 255, 0.5);
+            display: inline-block;
+            background: linear-gradient(135deg, var(--title-gradient-start) 0%, var(--title-gradient-mid) 60%, var(--title-gradient-end) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Genshin Impact', 'Arial', sans-serif;
+            letter-spacing: 2px;
+            padding: 10px 20px;
+            position: relative;
+        }
+
+        .header h1:hover {
+            transform: scale(1.05) translateY(-2px);
+            filter: drop-shadow(0 6px 20px rgba(255, 0, 136, 0.5));
+        }
+
+        .title-edit-bar {
+            position: absolute;
+            bottom: 0;
+            left: 10%;
+            right: 10%;
+            height: 4px;
+            background: linear-gradient(90deg, #ff0088, #ff66b3, #ffffff);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            border-radius: 2px;
+        }
+
+        .header h1:hover .title-edit-bar {
+            opacity: 1;
+        }
+
+        .title-edit-icon {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            font-size: 0.5em;
+            filter: none;
+            -webkit-text-fill-color: #ff0088;
+        }
+
+        .header h1:hover .title-edit-icon {
+            opacity: 1;
+        }
+
+        /* Customization Panel */
+        .customize-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            font-size: 1.5em;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .customize-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .customize-panel {
+            position: fixed;
+            top: 0;
+            right: -400px;
+            width: 380px;
+            height: 100vh;
+            background: #2d2d2d;
+            color: white;
+            box-shadow: -5px 0 20px rgba(0, 0, 0, 0.3);
+            transition: right 0.3s ease;
+            z-index: 999;
+            overflow-y: auto;
+            padding: 20px;
+        }
+
+        .customize-panel.open {
+            right: 0;
+        }
+
+        .customize-panel h3 {
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+            color: #fff;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 5px;
+        }
+
+        .customize-panel h2 {
+            margin-top: 0;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            text-align: center;
+        }
+
+        .close-panel {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5em;
+            cursor: pointer;
+        }
+
+        .theme-toggle {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .theme-btn {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #555;
+            background: #3d3d3d;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .theme-btn.active {
+            border-color: #667eea;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .color-group {
+            margin-bottom: 20px;
+            background: #3d3d3d;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .color-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .color-item label {
+            font-size: 0.9em;
+        }
+
+        .color-picker-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .color-picker {
+            width: 50px;
+            height: 35px;
+            border: 2px solid #555;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .color-code {
+            font-family: monospace;
+            font-size: 0.85em;
+            color: #aaa;
+        }
+
+        .slider-group {
+            margin-bottom: 15px;
+        }
+
+        .slider-group label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-size: 0.9em;
+        }
+
+        .slider {
+            width: 100%;
+            height: 6px;
+            border-radius: 3px;
+            background: #555;
+            outline: none;
+            -webkit-appearance: none;
+        }
+
+        .slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            cursor: pointer;
+        }
+
+        .slider::-moz-range-thumb {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            cursor: pointer;
+            border: none;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .action-buttons button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .surprise-btn {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        .reset-btn {
+            background: #555;
+            color: white;
+        }
+
+        .surprise-btn:hover,
+        .reset-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Credits */
+        .credits {
+            position: fixed;
+            bottom: 20px;
+            right: 90px;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 10px 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            font-size: 0.75em;
+            color: #333;
+            backdrop-filter: blur(10px);
+            text-align: left;
+            z-index: 1000;
+        }
+
+        .credits-line {
+            margin: 2px 0;
+            white-space: nowrap;
+        }
+
+        .credits strong {
+            color: #667eea;
+        }
+
+        /* Import Button */
+        .import-btn {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            font-size: 1.5em;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .import-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .instruction-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 1001;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .instruction-content {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 600px;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+        }
+
+        .instruction-content h2 {
+            color: #667eea;
+            margin-top: 0;
+        }
+
+        .instruction-content ol {
+            line-height: 1.8;
+            color: #333;
+        }
+
+        .instruction-content li {
+            margin-bottom: 10px;
+        }
+
+        .code-box {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            margin: 10px 0;
+            overflow-x: auto;
+            position: relative;
+        }
+
+        .copy-btn-code {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.85em;
+        }
+
+        .copy-btn-code:hover {
+            background: #5566d6;
+        }
+
+        .close-instruction {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: none;
+            border: none;
+            font-size: 1.5em;
+            cursor: pointer;
+            color: #999;
+        }
+
+        .close-instruction:hover {
+            color: #333;
+        }
+
+
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .stat-item {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .grid-container {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 20px;
+            justify-content: flex-start;
+            overflow-x: auto;
+        }
+
+        .column-wrapper {
+            display: flex;
+            gap: 5px;
+            align-items: stretch;
+        }
+
+        .banner-column {
+            flex: 0 0 auto;
+            width: 340px;
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid #ddd;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .column-1 { background: var(--column-1-bg); }
+        .column-2 { background: var(--column-2-bg); }
+        .column-3 { background: var(--column-3-bg); }
+        .column-4 { background: var(--column-4-bg); }
+        .column-5 { background: var(--column-5-bg); }
+        .column-6 { background: var(--column-6-bg); }
+        .column-7 { background: var(--column-7-bg); }
+        .column-8 { background: var(--column-8-bg); }
+
+        .progress-bar-container {
+            flex: 0 0 auto;
+            width: 50px;
+            border-radius: 10px;
+            padding: 8px 3px;
+            border: 2px solid #ddd;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .fiftyfifty-1 { background: var(--fiftyfifty-1-bg); }
+        .fiftyfifty-2 { background: var(--fiftyfifty-2-bg); }
+        .fiftyfifty-3 { background: var(--fiftyfifty-3-bg); }
+        .fiftyfifty-4 { background: var(--fiftyfifty-4-bg); }
+        .fiftyfifty-5 { background: var(--fiftyfifty-5-bg); }
+        .fiftyfifty-6 { background: var(--fiftyfifty-6-bg); }
+        .fiftyfifty-7 { background: var(--fiftyfifty-7-bg); }
+        .fiftyfifty-8 { background: var(--fiftyfifty-8-bg); }
+
+        .progress-bar-header {
+            text-align: center;
+            font-weight: bold;
+            color: white;
+            font-size: 0.9em;
+            padding: 8px 5px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 8px;
+            margin-bottom: 5px;
+            min-height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .progress-segment {
+            height: 100%;
+            min-height: 40px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+            font-size: 1.2em;
+            border: 2px solid #ddd;
+        }
+
+        .progress-segment:hover {
+            transform: scale(1.05);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .segment-won {
+            background: linear-gradient(135deg, #90ee90, #66cc66);
+        }
+
+        .segment-lost {
+            background: linear-gradient(135deg, #ff6b6b, #ff3838);
+        }
+
+        .segment-empty {
+            background: #e0e0e0;
+            color: #999;
+        }
+
+        .banner-header {
+            text-align: center;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: white;
+            padding: 8px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 8px;
+            margin-bottom: 5px;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .banner-header:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+
+        .edit-bar {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #ff6b6b, #ffd93d);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .banner-header:hover .edit-bar {
+            opacity: 1;
+        }
+
+        .edit-icon {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            font-size: 0.9em;
+        }
+
+        .banner-header:hover .edit-icon {
+            opacity: 1;
+        }
+
+        .character-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px;
+            background: white;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            min-height: 95px;
+            position: relative;
+        }
+
+        .character-row:hover {
+            transform: translateX(3px);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .delete-btn {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            background: #ff4444;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.3s ease, transform 0.2s ease;
+            font-size: 14px;
+            font-weight: bold;
+            z-index: 10;
+        }
+
+        .character-row:hover .delete-btn {
+            opacity: 1;
+        }
+
+        .delete-btn:hover {
+            background: #cc0000;
+            transform: scale(1.1);
+        }
+
+        .banner-preview {
+            width: 120px;
+            height: 85px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.75em;
+            text-align: center;
+            font-weight: bold;
+            flex-shrink: 0;
+            overflow: hidden;
+            position: relative;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .banner-preview.has-image {
+            background: none;
+        }
+
+        .banner-preview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center center;
+        }
+
+        .banner-preview-text {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.8), rgba(118, 75, 162, 0.8));
+        }
+
+        .character-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #84fab0, #8fd3f4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #333;
+            border: 3px solid #fff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .character-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        .character-level {
+            flex: 1;
+            text-align: center;
+            font-size: 1.8em;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 5px;
+            min-width: 60px;
+        }
+
+        .level-complete {
+            background: linear-gradient(135deg, #ff6b6b, #ff3838);
+            color: white;
+        }
+
+        .level-high {
+            background: linear-gradient(135deg, #ffb347, #ff6b6b);
+            color: white;
+        }
+
+        .level-medium {
+            background: linear-gradient(135deg, #90ee90, #66cc66);
+            color: white;
+        }
+
+        .level-low {
+            background: linear-gradient(135deg, var(--level-1-60-start), var(--level-1-60-end));
+            color: white;
+        }
+
+        .level-medium {
+            background: linear-gradient(135deg, var(--level-61-70-start), var(--level-61-70-end));
+            color: white;
+        }
+
+        .level-high {
+            background: linear-gradient(135deg, var(--level-71-80-start), var(--level-71-80-end));
+            color: white;
+        }
+
+        .level-max {
+            background: linear-gradient(135deg, var(--level-81-90-start), var(--level-81-90-end));
+            color: white;
+        }
+
+        .level-empty {
+            background: #f0f0f0;
+            color: #999;
+        }
+
+        .constellation {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: #ff6b6b;
+            color: white;
+            border-radius: 50%;
+            width: 25px;
+            height: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8em;
+            font-weight: bold;
+            border: 2px solid white;
+            z-index: 10;
+        }
+
+        .character-icon-wrapper {
+            position: relative;
+            z-index: 5;
+        }
+
+        .controls {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 0 5px;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 350px;
+            width: 90%;
+        }
+
+        .modal-content h2 {
+            margin-bottom: 15px;
+            color: #4a148c;
+            font-size: 1.3em;
+        }
+
+        .modal-content input,
+        .modal-content select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 0.95em;
+        }
+
+        @media (max-width: 1400px) {
+            .grid-container {
+                flex-wrap: wrap;
+            }
+            
+            .banner-column {
+                min-width: 45%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .grid-container {
+                flex-direction: column;
+            }
+            
+            .banner-column {
+                width: 100%;
+            }
+            
+            .header h1 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 id="mainTitle" onclick="editTitle()">
+                <span id="titleText">🌟 Road to Full F2P All 5★ 🌟</span>
+                <span class="title-edit-icon">✏️</span>
+                <div class="title-edit-bar"></div>
+            </h1>
+        </div>
+
+        <div id="gridContainer" class="grid-container"></div>
+
+        <!-- Customization Button -->
+        <button class="customize-btn" onclick="toggleCustomizePanel()">🎨</button>
+
+        <!-- Import Button -->
+        <button class="import-btn" onclick="toggleInstructionModal()" title="Importer depuis Genshin Impact">📥</button>
+
+        <!-- Credits -->
+        <div class="credits">
+            <div class="credits-line">Créé par <strong>Ruby_Ruvika</strong></div>
+            <div class="credits-line">Inspiré par <strong>Pictoract</strong></div>
+            <div class="credits-line">© 2025</div>
+        </div>
+
+        <!-- Instruction Modal -->
+        <div id="instructionModal" class="instruction-modal">
+            <div class="instruction-content">
+                <button class="close-instruction" onclick="toggleInstructionModal()">✕</button>
+                <h2>📥 Importer vos données depuis Genshin Impact</h2>
+                
+                <h3>🎮 Méthode automatique (PowerShell)</h3>
+                <ol>
+                    <li>Ouvrez <strong>Genshin Impact</strong> et consultez votre historique de vœux (Menu Paimon → Historique)</li>
+                    <li>Ouvrez <strong>PowerShell</strong> (clic droit sur Windows → PowerShell)</li>
+                    <li>Copiez et collez cette commande :</li>
+                </ol>
+                
+                <div class="code-box">
+                    <button class="copy-btn-code" onclick="copyPowerShellCommand()">📋 Copier</button>
+                    <code id="powerShellCommand">Set-ExecutionPolicy Bypass -Scope Process -Force; iex (New-Object Net.WebClient).DownloadString('https://gist.githubusercontent.com/2vftb9c4yw-cyber/97c7f7cd1c33894a36f2b43d45e24070/raw/getlink.ps1')</code>
+                </div>
+
+                <p style="color: #666; font-size: 0.9em;">✅ L'URL de votre historique sera automatiquement copiée dans votre presse-papiers</p>
+
+                <hr style="margin: 20px 0; border: none; border-top: 1px solid #ddd;">
+
+                <h3>📝 Méthode manuelle</h3>
+                <ol>
+                    <li>Ouvrez Genshin Impact et allez dans l'historique des vœux</li>
+                    <li>Ouvrez ce fichier : <code style="background: #f0f0f0; padding: 2px 5px;">%USERPROFILE%\AppData\LocalLow\miHoYo\Genshin Impact\output_log.txt</code></li>
+                    <li>Cherchez une URL contenant <strong>"getGachaLog"</strong> et <strong>"authkey"</strong></li>
+                    <li>Copiez cette URL complète</li>
+                    <li>Collez-la dans le champ ci-dessous :</li>
+                </ol>
+
+                <textarea id="authKeyInput" placeholder="Collez votre URL ici..." style="width: 100%; height: 100px; padding: 10px; border: 2px solid #ddd; border-radius: 5px; font-size: 0.9em;"></textarea>
+                
+                <button onclick="importFromUrl()" style="width: 100%; padding: 15px; background: linear-gradient(135deg, #667eea, #764ba2); color: white; border: none; border-radius: 8px; font-size: 1em; font-weight: bold; cursor: pointer; margin-top: 10px;">🚀 Importer les données</button>
+
+                <p style="color: #999; font-size: 0.85em; margin-top: 10px; text-align: center;">Vos données restent privées et ne sont jamais envoyées à un serveur</p>
+            </div>
+        </div>
+
+        <!-- Customization Panel -->
+        <div id="customizePanel" class="customize-panel">
+            <button class="close-panel" onclick="toggleCustomizePanel()">✕</button>
+            <h2>🎨 Personnalisation</h2>
+
+            <h3>Apparence</h3>
+            <div class="theme-toggle">
+                <button class="theme-btn active" id="lightTheme" onclick="setTheme('light')">
+                    ☀️ Clair
+                </button>
+                <button class="theme-btn" id="darkTheme" onclick="setTheme('dark')">
+                    🌙 Sombre
+                </button>
+            </div>
+
+            <h3>Couleurs du fond</h3>
+            <div class="color-group">
+                <div class="color-item">
+                    <label>Début</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="bgStart" value="#667eea" onchange="updateColors()">
+                        <span class="color-code" id="bgStartCode">#667eea</span>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>Milieu</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="bgMid" value="#764ba2" onchange="updateColors()">
+                        <span class="color-code" id="bgMidCode">#764ba2</span>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>Fin</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="bgEnd" value="#f093fb" onchange="updateColors()">
+                        <span class="color-code" id="bgEndCode">#f093fb</span>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Couleurs du titre</h3>
+            <div class="color-group">
+                <div class="color-item">
+                    <label>Début</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="titleStart" value="#ff0088" onchange="updateColors()">
+                        <span class="color-code" id="titleStartCode">#ff0088</span>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>Milieu</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="titleMid" value="#ff66b3" onchange="updateColors()">
+                        <span class="color-code" id="titleMidCode">#ff66b3</span>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>Fin</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="titleEnd" value="#ffffff" onchange="updateColors()">
+                        <span class="color-code" id="titleEndCode">#ffffff</span>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Fond des colonnes</h3>
+            <div class="color-group">
+                <div class="color-item">
+                    <label>Colonne 1</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="column1Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="column1Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>Colonne 2</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="column2Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="column2Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>Colonne 3</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="column3Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="column3Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>Colonne 4</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="column4Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="column4Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>Colonne 5</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="column5Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="column5Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>Colonne 6</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="column6Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="column6Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>Colonne 7</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="column7Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="column7Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>Colonne 8</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="column8Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="column8Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+            </div>
+
+            <h3>Fond des barres 50/50</h3>
+            <div class="color-group">
+                <div class="color-item">
+                    <label>50/50 - 1</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="fiftyfifty1Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="fiftyfifty1Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>50/50 - 2</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="fiftyfifty2Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="fiftyfifty2Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>50/50 - 3</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="fiftyfifty3Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="fiftyfifty3Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>50/50 - 4</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="fiftyfifty4Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="fiftyfifty4Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>50/50 - 5</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="fiftyfifty5Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="fiftyfifty5Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>50/50 - 6</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="fiftyfifty6Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="fiftyfifty6Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>50/50 - 7</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="fiftyfifty7Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="fiftyfifty7Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>50/50 - 8</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="fiftyfifty8Bg" value="#ffffff" onchange="updateColumnColors()">
+                        <input type="range" class="slider" id="fiftyfifty8Alpha" min="0" max="100" value="50" oninput="updateColumnColors()" style="width: 60px; margin-left: 5px;">
+                    </div>
+                </div>
+            </div>
+
+            <h3>Contrôles du dégradé</h3>
+            <div class="color-group">
+                <div class="slider-group">
+                    <label>
+                        <span>Direction du dégradé</span>
+                        <span id="angleValue">135°</span>
+                    </label>
+                    <input type="range" class="slider" id="gradientAngle" min="0" max="360" value="135" oninput="updateGradient()">
+                </div>
+            </div>
+
+            <h3>Couleurs des niveaux Pity</h3>
+            <div class="color-group">
+                <div class="color-item">
+                    <label>1-60 (Début)</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="level160Start" value="#ffd93d" onchange="updateColors()">
+                        <span class="color-code" id="level160StartCode">#ffd93d</span>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>1-60 (Fin)</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="level160End" value="#ffb347" onchange="updateColors()">
+                        <span class="color-code" id="level160EndCode">#ffb347</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="color-group">
+                <div class="color-item">
+                    <label>61-70 (Début)</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="level6170Start" value="#90ee90" onchange="updateColors()">
+                        <span class="color-code" id="level6170StartCode">#90ee90</span>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>61-70 (Fin)</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="level6170End" value="#66cc66" onchange="updateColors()">
+                        <span class="color-code" id="level6170EndCode">#66cc66</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="color-group">
+                <div class="color-item">
+                    <label>71-80 (Début)</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="level7180Start" value="#ffb347" onchange="updateColors()">
+                        <span class="color-code" id="level7180StartCode">#ffb347</span>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>71-80 (Fin)</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="level7180End" value="#ff6b6b" onchange="updateColors()">
+                        <span class="color-code" id="level7180EndCode">#ff6b6b</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="color-group">
+                <div class="color-item">
+                    <label>81-90 (Début)</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="level8190Start" value="#ff6b6b" onchange="updateColors()">
+                        <span class="color-code" id="level8190StartCode">#ff6b6b</span>
+                    </div>
+                </div>
+                <div class="color-item">
+                    <label>81-90 (Fin)</label>
+                    <div class="color-picker-wrapper">
+                        <input type="color" class="color-picker" id="level8190End" value="#ff3838" onchange="updateColors()">
+                        <span class="color-code" id="level8190EndCode">#ff3838</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="surprise-btn" onclick="surpriseMe()">🎲 Surprends-moi !</button>
+                <button class="reset-btn" onclick="resetColors()">🔄 Réinitialiser</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn" onclick="addCharacter()">➕ Ajouter Personnage</button>
+            <button class="btn" onclick="exportData()">💾 Exporter</button>
+            <button class="btn" onclick="importData()">📥 Importer</button>
+        </div>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>Ajouter/Modifier Personnage</h2>
+            <input type="hidden" id="editIndex">
+            <input type="hidden" id="charName">
+            <input type="number" id="charLevel" placeholder="Pity (0-90)" min="0" max="90">
+            <input type="number" id="charConst" placeholder="Constellation (0-6)" min="0" max="6">
+            <select id="charBanner">
+                <option value="0">Bannière 1</option>
+                <option value="1">Bannière 2</option>
+                <option value="2">Bannière 3</option>
+                <option value="3">Bannière 4</option>
+                <option value="4">Bannière 5</option>
+                <option value="5">Bannière 6</option>
+                <option value="6">Bannière 7</option>
+                <option value="7">Bannière 8</option>
+                <option value="8">Bannière 9</option>
+                <option value="9">Bannière 10</option>
+                <option value="10">Bannière 11</option>
+                <option value="11">Bannière 12</option>
+                <option value="12">Bannière 13</option>
+                <option value="13">Bannière 14</option>
+                <option value="14">Bannière 15</option>
+                <option value="15">Bannière 16</option>
+                <option value="16">Bannière 17</option>
+                <option value="17">Bannière 18</option>
+                <option value="18">Bannière 19</option>
+                <option value="19">Bannière 20</option>
+                <option value="20">Bannière 21</option>
+                <option value="21">Bannière 22</option>
+                <option value="22">Bannière 23</option>
+                <option value="23">Bannière 24</option>
+                <option value="24">Bannière 25</option>
+                <option value="25">Bannière 26</option>
+                <option value="26">Bannière 27</option>
+                <option value="27">Bannière 28</option>
+                <option value="28">Bannière 29</option>
+                <option value="29">Bannière 30</option>
+                <option value="30">Bannière 31</option>
+                <option value="31">Bannière 32</option>
+                <option value="32">Bannière 33</option>
+                <option value="33">Bannière 34</option>
+                <option value="34">Bannière 35</option>
+                <option value="35">Bannière 36</option>
+                <option value="36">Bannière 37</option>
+                <option value="37">Bannière 38</option>
+                <option value="38">Bannière 39</option>
+                <option value="39">Bannière 40</option>
+                <option value="40">Bannière 41</option>
+                <option value="41">Bannière 42</option>
+                <option value="42">Bannière 43</option>
+                <option value="43">Bannière 44</option>
+                <option value="44">Bannière 45</option>
+                <option value="45">Bannière 46</option>
+                <option value="46">Bannière 47</option>
+                <option value="47">Bannière 48</option>
+                <option value="48">Bannière 49</option>
+                <option value="49">Bannière 50</option>
+                <option value="50">Bannière 51</option>
+                <option value="51">Bannière 52</option>
+                <option value="52">Bannière 53</option>
+                <option value="53">Bannière 54</option>
+                <option value="54">Bannière 55</option>
+                <option value="55">Bannière 56</option>
+                <option value="56">Bannière 57</option>
+                <option value="57">Bannière 58</option>
+                <option value="58">Bannière 59</option>
+                <option value="59">Bannière 60</option>
+                <option value="60">Bannière 61</option>
+                <option value="61">Bannière 62</option>
+                <option value="62">Bannière 63</option>
+                <option value="63">Bannière 64</option>
+                <option value="64">Bannière 65</option>
+                <option value="65">Bannière 66</option>
+                <option value="66">Bannière 67</option>
+                <option value="67">Bannière 68</option>
+                <option value="68">Bannière 69</option>
+                <option value="69">Bannière 70</option>
+                <option value="70">Bannière 71</option>
+                <option value="71">Bannière 72</option>
+                <option value="72">Bannière 73</option>
+                <option value="73">Bannière 74</option>
+                <option value="74">Bannière 75</option>
+                <option value="75">Bannière 76</option>
+                <option value="76">Bannière 77</option>
+                <option value="77">Bannière 78</option>
+                <option value="78">Bannière 79</option>
+                <option value="79">Bannière 80</option>
+                <option value="80">Bannière 81</option>
+                <option value="81">Bannière 82</option>
+                <option value="82">Bannière 83</option>
+                <option value="83">Bannière 84</option>
+                <option value="84">Bannière 85</option>
+                <option value="85">Bannière 86</option>
+                <option value="86">Bannière 87</option>
+                <option value="87">Bannière 88</option>
+                <option value="88">Bannière 89</option>
+                <option value="89">Bannière 90</option>
+                <option value="90">Bannière 91</option>
+                <option value="91">Bannière 92</option>
+                <option value="92">Bannière 93</option>
+                <option value="93">Bannière 94</option>
+                <option value="94">Bannière 95</option>
+                <option value="95">Bannière 96</option>
+                <option value="96">Bannière 97</option>
+                <option value="97">Bannière 98</option>
+                <option value="98">Bannière 99</option>
+                <option value="99">Bannière 100</option>
+                <option value="100">Bannière 101</option>
+                <option value="101">Bannière 102</option>
+                <option value="102">Bannière 103</option>
+                <option value="103">Bannière 104</option>
+                <option value="104">Bannière 105</option>
+                <option value="105">Bannière 106</option>
+                <option value="106">Bannière 107</option>
+                <option value="107">Bannière 108</option>
+                <option value="108">Bannière 109</option>
+                <option value="109">Bannière 110</option>
+                <option value="110">Bannière 111</option>
+                <option value="111">Bannière 112</option>
+                <option value="112">Bannière 113</option>
+                <option value="113">Bannière 114</option>
+                <option value="114">Bannière 115</option>
+                <option value="115">Bannière 116</option>
+                <option value="116">Bannière 117</option>
+                <option value="117">Bannière 118</option>
+                <option value="118">Bannière 119</option>
+                <option value="119">Bannière 120</option>
+            </select>
+            <div style="margin-top: 10px;">
+                <label style="display: block; margin-bottom: 5px; color: #4a148c; font-weight: bold;">Image de bannière:</label>
+                <input type="file" id="bannerImage" accept="image/*" style="padding: 5px;">
+                <div id="imagePreview" style="margin-top: 10px; max-width: 100px; max-height: 75px; overflow: hidden; border-radius: 5px; display: none;">
+                    <img id="previewImg" style="width: 100%; height: auto;">
+                </div>
+                <button type="button" onclick="removeBannerImage()" style="margin-top: 5px; padding: 5px 10px; background: #ff6b6b; color: white; border: none; border-radius: 5px; cursor: pointer; display: none;" id="removeImgBtn">Supprimer l'image</button>
+            </div>
+            <div style="margin-top: 10px;">
+                <label style="display: block; margin-bottom: 5px; color: #4a148c; font-weight: bold;">Image du personnage (icône):</label>
+                <input type="file" id="characterImage" accept="image/*" style="padding: 5px;">
+                <div id="charImagePreview" style="margin-top: 10px; max-width: 50px; max-height: 50px; overflow: hidden; border-radius: 50%; display: none;">
+                    <img id="charPreviewImg" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <button type="button" onclick="removeCharacterImage()" style="margin-top: 5px; padding: 5px 10px; background: #ff6b6b; color: white; border: none; border-radius: 5px; cursor: pointer; display: none;" id="removeCharImgBtn">Supprimer l'image</button>
+            </div>
+            <div style="margin-top: 20px;">
+                <button class="btn" onclick="saveCharacter()">💾 Sauvegarder</button>
+                <button class="btn" onclick="closeModal()">❌ Annuler</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="titleModal" class="modal">
+        <div class="modal-content">
+            <h2>Modifier le titre</h2>
+            <input type="text" id="titleInput" placeholder="Entrez le nouveau titre" style="width: 100%; padding: 10px; font-size: 1em;">
+            <div style="margin-top: 15px; display: flex; justify-content: center; gap: 10px;">
+                <button class="btn" onclick="saveTitle()">💾 Sauvegarder</button>
+                <button class="btn" onclick="closeTitleModal()">❌ Annuler</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="columnModal" class="modal">
+        <div class="modal-content">
+            <h2>Modifier la colonne</h2>
+            <input type="hidden" id="editColumnIndex">
+            <input type="text" id="columnInput" placeholder="Entrez le nouveau nom" style="width: 100%; padding: 10px; font-size: 1em;">
+            <div style="margin-top: 15px; display: flex; justify-content: center; gap: 10px;">
+                <button class="btn" onclick="saveColumnName()">💾 Sauvegarder</button>
+                <button class="btn" onclick="closeColumnModal()">❌ Annuler</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let characters = [];
+        let pageTitle = '🌟 Road to Full F2P All 5★ 🌟';
+        let columnNames = ['Colonne 1', 'Colonne 2', 'Colonne 3', 'Colonne 4', 'Colonne 5', 'Colonne 6', 'Colonne 7', 'Colonne 8'];
+        let fiftyFiftyResults = {
+            0: [], // Colonne 1
+            1: [], // Colonne 2
+            2: [], // Colonne 3
+            3: [], // Colonne 4
+            4: [], // Colonne 5
+            5: [], // Colonne 6
+            6: [], // Colonne 7
+            7: []  // Colonne 8
+        };
+        
+        const bannerNames = [
+            'Bannière 1', 'Bannière 2', 'Bannière 3', 'Bannière 4', 'Bannière 5',
+            'Bannière 6', 'Bannière 7', 'Bannière 8', 'Bannière 9', 'Bannière 10',
+            'Bannière 11', 'Bannière 12', 'Bannière 13', 'Bannière 14', 'Bannière 15'
+        ];
+
+        // Initialiser avec des données d'exemple
+        function initSampleData() {
+            const sampleChars = [];
+            
+            // 8 colonnes de 15 bannières chacune = 120 bannières
+            for (let col = 0; col < 8; col++) {
+                for (let i = 0; i < 15; i++) {
+                    sampleChars.push({ 
+                        name: `C${col+1}-${i+1}`, 
+                        level: 70 + Math.floor(Math.random() * 20), 
+                        constellation: Math.floor(Math.random() * 3), 
+                        banner: col * 15 + i, 
+                        column: col, 
+                        bannerImage: null, 
+                        characterImage: null 
+                    });
+                }
+            }
+            
+            const saved = localStorage.getItem('gachaCharacters');
+            if (!saved) {
+                characters = sampleChars;
+                saveToStorage();
+            } else {
+                characters = JSON.parse(saved);
+            }
+            
+            // Load saved title
+            const savedTitle = localStorage.getItem('gachaTitle');
+            if (savedTitle) {
+                pageTitle = savedTitle;
+                document.getElementById('titleText').textContent = pageTitle;
+            }
+            
+            // Load column names
+            const savedColumnNames = localStorage.getItem('columnNames');
+            if (savedColumnNames) {
+                columnNames = JSON.parse(savedColumnNames);
+            }
+            
+            // Load 50/50 results
+            const savedFiftyFifty = localStorage.getItem('fiftyFiftyResults');
+            if (savedFiftyFifty) {
+                try {
+                    const loaded = JSON.parse(savedFiftyFifty);
+                    // Merge with existing structure to ensure all 8 columns exist
+                    for (let col = 0; col < 8; col++) {
+                        if (loaded[col]) {
+                            fiftyFiftyResults[col] = loaded[col];
+                        } else {
+                            fiftyFiftyResults[col] = Array(15).fill(null);
+                        }
+                    }
+                } catch (e) {
+                    // If parsing fails, initialize fresh
+                    for (let col = 0; col < 8; col++) {
+                        fiftyFiftyResults[col] = Array(15).fill(null);
+                    }
+                }
+            } else {
+                // Initialize with 15 empty slots per column
+                for (let col = 0; col < 8; col++) {
+                    fiftyFiftyResults[col] = Array(15).fill(null);
+                }
+            }
+        }
+
+        function getLevelClass(level) {
+            if (level >= 81) return 'level-complete';  // Hard pity (81-90) - Rouge dégradé
+            if (level >= 71) return 'level-high';      // Pity (71-80) - Orange/Rouge dégradé
+            if (level >= 61) return 'level-medium';    // Soft pity (61-70) - Vert dégradé
+            if (level >= 1) return 'level-low';        // Ultra soft pity (1-60) - Jaune dégradé
+            return 'level-empty';
+        }
+
+        function renderGrid() {
+            const container = document.getElementById('gridContainer');
+            container.innerHTML = '';
+
+            // 8 colonnes
+            for (let col = 0; col < 8; col++) {
+                const columnWrapper = document.createElement('div');
+                columnWrapper.className = 'column-wrapper';
+
+                const column = document.createElement('div');
+                column.className = `banner-column column-${col + 1}`;
+
+                // Header de colonne
+                const header = document.createElement('div');
+                header.className = 'banner-header';
+                header.style.cursor = 'pointer';
+                
+                const headerText = document.createElement('span');
+                headerText.textContent = columnNames[col] || `Colonne ${col + 1}`;
+                
+                const editIcon = document.createElement('span');
+                editIcon.className = 'edit-icon';
+                editIcon.textContent = '✏️';
+                
+                const editBar = document.createElement('div');
+                editBar.className = 'edit-bar';
+                
+                header.appendChild(headerText);
+                header.appendChild(editIcon);
+                header.appendChild(editBar);
+                
+                // Simplified click handler with closure
+                (function(colIdx) {
+                    header.onclick = function(e) {
+                        console.log('Header clicked, column:', colIdx);
+                        document.getElementById('editColumnIndex').value = colIdx;
+                        document.getElementById('columnInput').value = columnNames[colIdx];
+                        document.getElementById('columnModal').style.display = 'flex';
+                    };
+                })(col);
+                
+                column.appendChild(header);
+
+                // 15 bannières par colonne
+                for (let b = 0; b < 15; b++) {
+                    const bannerIndex = col * 15 + b;
+                    const bannerChars = characters.filter(c => c.banner === bannerIndex);
+                    
+                    const row = document.createElement('div');
+                    row.className = 'character-row';
+                    
+                    // Si des personnages existent pour cette bannière
+                    if (bannerChars.length > 0) {
+                        const char = bannerChars[0];
+                        const charIndex = characters.indexOf(char);
+                        
+                        // Delete button
+                        const deleteBtn = document.createElement('button');
+                        deleteBtn.className = 'delete-btn';
+                        deleteBtn.innerHTML = '↺';
+                        deleteBtn.title = 'Réinitialiser le pity';
+                        deleteBtn.onclick = (e) => {
+                            e.stopPropagation();
+                            deleteCharacter(charIndex);
+                        };
+                        row.appendChild(deleteBtn);
+                        
+                        row.onclick = () => editCharacter(charIndex);
+
+                        const banner = document.createElement('div');
+                        banner.className = 'banner-preview';
+                        
+                        if (char.bannerImage) {
+                            banner.classList.add('has-image');
+                            const img = document.createElement('img');
+                            img.src = char.bannerImage;
+                            banner.appendChild(img);
+                        } else {
+                            const textDiv = document.createElement('div');
+                            textDiv.className = 'banner-preview-text';
+                            textDiv.textContent = `B${bannerIndex + 1}`;
+                            banner.appendChild(textDiv);
+                        }
+
+                        const iconWrapper = document.createElement('div');
+                        iconWrapper.className = 'character-icon-wrapper';
+                        
+                        const icon = document.createElement('div');
+                        icon.className = 'character-icon';
+                        
+                        if (char.characterImage) {
+                            const charImg = document.createElement('img');
+                            charImg.src = char.characterImage;
+                            icon.appendChild(charImg);
+                        } else {
+                            icon.textContent = char.name.substring(0, 2).toUpperCase();
+                        }
+                        
+                        if (char.constellation > 0) {
+                            const const_badge = document.createElement('div');
+                            const_badge.className = 'constellation';
+                            const_badge.textContent = `C${char.constellation}`;
+                            iconWrapper.appendChild(const_badge);
+                        }
+                        
+                        iconWrapper.appendChild(icon);
+
+                        const level = document.createElement('div');
+                        level.className = `character-level ${getLevelClass(char.level)}`;
+                        level.textContent = char.level || '—';
+
+                        row.appendChild(banner);
+                        row.appendChild(iconWrapper);
+                        row.appendChild(level);
+                    } else {
+                        // Slot vide
+                        row.onclick = () => addCharacterToBanner(bannerIndex);
+                        
+                        const banner = document.createElement('div');
+                        banner.className = 'banner-preview';
+                        banner.textContent = `B${bannerIndex + 1}`;
+                        
+                        const icon = document.createElement('div');
+                        icon.className = 'character-icon';
+                        icon.style.background = '#e0e0e0';
+                        icon.textContent = '➕';
+
+                        const level = document.createElement('div');
+                        level.className = 'character-level level-empty';
+                        level.textContent = '—';
+
+                        row.appendChild(banner);
+                        row.appendChild(icon);
+                        row.appendChild(level);
+                    }
+                    
+                    column.appendChild(row);
+                }
+
+                columnWrapper.appendChild(column);
+
+                // Ajouter la barre de progression
+                const progressBar = createProgressBar(col);
+                columnWrapper.appendChild(progressBar);
+
+                container.appendChild(columnWrapper);
+            }
+        }
+
+        function createProgressBar(colIndex) {
+            const progressContainer = document.createElement('div');
+            progressContainer.className = `progress-bar-container fiftyfifty-${colIndex + 1}`;
+
+            // Add header
+            const header = document.createElement('div');
+            header.className = 'progress-bar-header';
+            header.textContent = '50/50';
+            progressContainer.appendChild(header);
+
+            // Ensure the column exists in fiftyFiftyResults
+            if (!fiftyFiftyResults[colIndex]) {
+                fiftyFiftyResults[colIndex] = Array(15).fill(null);
+            }
+
+            // Créer 15 segments cliquables
+            for (let i = 0; i < 15; i++) {
+                const segment = document.createElement('div');
+                segment.className = 'progress-segment';
+                
+                const currentState = fiftyFiftyResults[colIndex][i];
+                
+                if (currentState === 'won') {
+                    segment.className += ' segment-won';
+                    segment.textContent = '✓';
+                    segment.title = 'Gagné le 50/50';
+                } else if (currentState === 'lost') {
+                    segment.className += ' segment-lost';
+                    segment.textContent = '✗';
+                    segment.title = 'Perdu le 50/50';
+                } else {
+                    segment.className += ' segment-empty';
+                    segment.textContent = '';
+                    segment.title = 'Cliquez pour marquer';
+                }
+                
+                segment.onclick = () => toggle5050State(colIndex, i);
+                
+                progressContainer.appendChild(segment);
+            }
+
+            return progressContainer;
+        }
+
+        function toggle5050State(colIndex, segmentIndex) {
+            const currentState = fiftyFiftyResults[colIndex][segmentIndex];
+            
+            if (currentState === null) {
+                fiftyFiftyResults[colIndex][segmentIndex] = 'won';
+            } else if (currentState === 'won') {
+                fiftyFiftyResults[colIndex][segmentIndex] = 'lost';
+            } else {
+                fiftyFiftyResults[colIndex][segmentIndex] = null;
+            }
+            
+            save5050Results();
+            renderGrid();
+        }
+
+        function save5050Results() {
+            localStorage.setItem('fiftyFiftyResults', JSON.stringify(fiftyFiftyResults));
+        }
+
+        function addCharacter() {
+            document.getElementById('editIndex').value = '';
+            document.getElementById('charLevel').value = '';
+            document.getElementById('charConst').value = '0';
+            document.getElementById('charBanner').value = '0';
+            document.getElementById('bannerImage').value = '';
+            document.getElementById('characterImage').value = '';
+            document.getElementById('imagePreview').style.display = 'none';
+            document.getElementById('removeImgBtn').style.display = 'none';
+            document.getElementById('charImagePreview').style.display = 'none';
+            document.getElementById('removeCharImgBtn').style.display = 'none';
+            document.getElementById('modal').style.display = 'flex';
+        }
+
+        function addCharacterToBanner(bannerIndex) {
+            document.getElementById('editIndex').value = '';
+            document.getElementById('charLevel').value = '';
+            document.getElementById('charConst').value = '0';
+            document.getElementById('charBanner').value = bannerIndex.toString();
+            document.getElementById('bannerImage').value = '';
+            document.getElementById('characterImage').value = '';
+            document.getElementById('imagePreview').style.display = 'none';
+            document.getElementById('removeImgBtn').style.display = 'none';
+            document.getElementById('charImagePreview').style.display = 'none';
+            document.getElementById('removeCharImgBtn').style.display = 'none';
+            document.getElementById('modal').style.display = 'flex';
+        }
+
+        // Handle image preview
+        document.addEventListener('DOMContentLoaded', function() {
+            const imageInput = document.getElementById('bannerImage');
+            if (imageInput) {
+                imageInput.addEventListener('change', function(e) {
+                    const file = e.target.files[0];
+                    if (file) {
+                        const reader = new FileReader();
+                        reader.onload = function(event) {
+                            document.getElementById('previewImg').src = event.target.result;
+                            document.getElementById('imagePreview').style.display = 'block';
+                            document.getElementById('removeImgBtn').style.display = 'inline-block';
+                        };
+                        reader.readAsDataURL(file);
+                    }
+                });
+            }
+            
+            const charImageInput = document.getElementById('characterImage');
+            if (charImageInput) {
+                charImageInput.addEventListener('change', function(e) {
+                    const file = e.target.files[0];
+                    if (file) {
+                        const reader = new FileReader();
+                        reader.onload = function(event) {
+                            document.getElementById('charPreviewImg').src = event.target.result;
+                            document.getElementById('charImagePreview').style.display = 'block';
+                            document.getElementById('removeCharImgBtn').style.display = 'inline-block';
+                        };
+                        reader.readAsDataURL(file);
+                    }
+                });
+            }
+        });
+
+        function removeBannerImage() {
+            document.getElementById('bannerImage').value = '';
+            document.getElementById('imagePreview').style.display = 'none';
+            document.getElementById('removeImgBtn').style.display = 'none';
+            document.getElementById('previewImg').src = '';
+        }
+
+        function removeCharacterImage() {
+            document.getElementById('characterImage').value = '';
+            document.getElementById('charImagePreview').style.display = 'none';
+            document.getElementById('removeCharImgBtn').style.display = 'none';
+            document.getElementById('charPreviewImg').src = '';
+        }
+
+        function editTitle() {
+            const currentTitle = document.getElementById('titleText').textContent;
+            document.getElementById('titleInput').value = currentTitle;
+            document.getElementById('titleModal').style.display = 'flex';
+        }
+
+        function saveTitle() {
+            const newTitle = document.getElementById('titleInput').value.trim();
+            if (newTitle) {
+                pageTitle = newTitle;
+                document.getElementById('titleText').textContent = pageTitle;
+                localStorage.setItem('gachaTitle', pageTitle);
+                closeTitleModal();
+            } else {
+                alert('Veuillez entrer un titre');
+            }
+        }
+
+        function closeTitleModal() {
+            document.getElementById('titleModal').style.display = 'none';
+        }
+
+        function saveColumnName() {
+            const colIndex = parseInt(document.getElementById('editColumnIndex').value);
+            const newName = document.getElementById('columnInput').value.trim();
+            
+            if (newName !== '') {
+                columnNames[colIndex] = newName;
+                localStorage.setItem('columnNames', JSON.stringify(columnNames));
+                renderGrid();
+                closeColumnModal();
+            } else {
+                alert('Veuillez entrer un nom');
+            }
+        }
+
+        function closeColumnModal() {
+            document.getElementById('columnModal').style.display = 'none';
+        }
+
+        function deleteCharacter(index) {
+            if (confirm('Voulez-vous vraiment réinitialiser le niveau de pity à 0 ?')) {
+                characters[index].level = 0;
+                saveToStorage();
+                renderGrid();
+            }
+        }
+
+        function editCharacter(index) {
+            const char = characters[index];
+            document.getElementById('editIndex').value = index;
+            document.getElementById('charLevel').value = char.level;
+            document.getElementById('charConst').value = char.constellation;
+            document.getElementById('charBanner').value = char.banner;
+            document.getElementById('bannerImage').value = '';
+            document.getElementById('characterImage').value = '';
+            
+            if (char.bannerImage) {
+                document.getElementById('previewImg').src = char.bannerImage;
+                document.getElementById('imagePreview').style.display = 'block';
+                document.getElementById('removeImgBtn').style.display = 'inline-block';
+            } else {
+                document.getElementById('imagePreview').style.display = 'none';
+                document.getElementById('removeImgBtn').style.display = 'none';
+            }
+            
+            if (char.characterImage) {
+                document.getElementById('charPreviewImg').src = char.characterImage;
+                document.getElementById('charImagePreview').style.display = 'block';
+                document.getElementById('removeCharImgBtn').style.display = 'inline-block';
+            } else {
+                document.getElementById('charImagePreview').style.display = 'none';
+                document.getElementById('removeCharImgBtn').style.display = 'none';
+            }
+            
+            document.getElementById('modal').style.display = 'flex';
+        }
+
+        function saveCharacter() {
+            const index = document.getElementById('editIndex').value;
+            const level = parseInt(document.getElementById('charLevel').value) || 0;
+            const constellation = parseInt(document.getElementById('charConst').value) || 0;
+            const banner = parseInt(document.getElementById('charBanner').value) || 0;
+            const bannerImageFile = document.getElementById('bannerImage').files[0];
+            const charImageFile = document.getElementById('characterImage').files[0];
+
+            // Auto-generate name from banner number
+            const name = `B${banner + 1}`;
+
+            const saveCharData = (bannerImage, characterImage) => {
+                const char = { name, level, constellation, banner, bannerImage, characterImage };
+
+                if (index === '') {
+                    characters.push(char);
+                } else {
+                    // Keep existing images if no new image uploaded
+                    if (!bannerImageFile && characters[parseInt(index)].bannerImage) {
+                        char.bannerImage = characters[parseInt(index)].bannerImage;
+                    }
+                    if (!charImageFile && characters[parseInt(index)].characterImage) {
+                        char.characterImage = characters[parseInt(index)].characterImage;
+                    }
+                    characters[parseInt(index)] = char;
+                }
+
+                saveToStorage();
+                renderGrid();
+                closeModal();
+            };
+
+            // Read both images if provided
+            let bannerImageData = null;
+            let charImageData = null;
+            let imagesLoaded = 0;
+            const totalImages = (bannerImageFile ? 1 : 0) + (charImageFile ? 1 : 0);
+
+            if (totalImages === 0) {
+                // No new images
+                const existingBannerImage = index !== '' && characters[parseInt(index)].bannerImage;
+                const existingCharImage = index !== '' && characters[parseInt(index)].characterImage;
+                const bannerPreviewVisible = document.getElementById('imagePreview').style.display !== 'none';
+                const charPreviewVisible = document.getElementById('charImagePreview').style.display !== 'none';
+                saveCharData(
+                    bannerPreviewVisible && existingBannerImage ? existingBannerImage : null,
+                    charPreviewVisible && existingCharImage ? existingCharImage : null
+                );
+                return;
+            }
+
+            const checkComplete = () => {
+                imagesLoaded++;
+                if (imagesLoaded === totalImages) {
+                    saveCharData(bannerImageData, charImageData);
+                }
+            };
+
+            if (bannerImageFile) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    bannerImageData = e.target.result;
+                    checkComplete();
+                };
+                reader.readAsDataURL(bannerImageFile);
+            }
+
+            if (charImageFile) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    charImageData = e.target.result;
+                    checkComplete();
+                };
+                reader.readAsDataURL(charImageFile);
+            }
+        }
+
+        function closeModal() {
+            document.getElementById('modal').style.display = 'none';
+        }
+
+        function saveToStorage() {
+            localStorage.setItem('gachaCharacters', JSON.stringify(characters));
+        }
+
+        function exportData() {
+            const data = JSON.stringify(characters, null, 2);
+            const blob = new Blob([data], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'gacha-tracker.json';
+            a.click();
+        }
+
+        function importData() {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.accept = 'application/json';
+            input.onchange = (e) => {
+                const file = e.target.files[0];
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    try {
+                        characters = JSON.parse(event.target.result);
+                        saveToStorage();
+                        renderGrid();
+                        alert('Données importées avec succès!');
+                    } catch (err) {
+                        alert('Erreur lors de l\'importation');
+                    }
+                };
+                reader.readAsText(file);
+            };
+            input.click();
+        }
+
+        // Fermer modal en cliquant à l'extérieur
+        window.onclick = (event) => {
+            const modal = document.getElementById('modal');
+            const titleModal = document.getElementById('titleModal');
+            const columnModal = document.getElementById('columnModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+            if (event.target === titleModal) {
+                closeTitleModal();
+            }
+            if (event.target === columnModal) {
+                closeColumnModal();
+            }
+        };
+
+        // Customization Functions
+        function toggleCustomizePanel() {
+            const panel = document.getElementById('customizePanel');
+            panel.classList.toggle('open');
+        }
+
+        function setTheme(theme) {
+            const body = document.body;
+            const lightBtn = document.getElementById('lightTheme');
+            const darkBtn = document.getElementById('darkTheme');
+            
+            if (theme === 'dark') {
+                body.classList.add('dark-mode');
+                darkBtn.classList.add('active');
+                lightBtn.classList.remove('active');
+            } else {
+                body.classList.remove('dark-mode');
+                lightBtn.classList.add('active');
+                darkBtn.classList.remove('active');
+            }
+            
+            localStorage.setItem('theme', theme);
+        }
+
+        function updateColors() {
+            // Background colors
+            const bgStart = document.getElementById('bgStart').value;
+            const bgMid = document.getElementById('bgMid').value;
+            const bgEnd = document.getElementById('bgEnd').value;
+            
+            document.documentElement.style.setProperty('--bg-gradient-start', bgStart);
+            document.documentElement.style.setProperty('--bg-gradient-mid', bgMid);
+            document.documentElement.style.setProperty('--bg-gradient-end', bgEnd);
+            
+            document.getElementById('bgStartCode').textContent = bgStart;
+            document.getElementById('bgMidCode').textContent = bgMid;
+            document.getElementById('bgEndCode').textContent = bgEnd;
+            
+            // Title colors
+            const titleStart = document.getElementById('titleStart').value;
+            const titleMid = document.getElementById('titleMid').value;
+            const titleEnd = document.getElementById('titleEnd').value;
+            
+            document.documentElement.style.setProperty('--title-gradient-start', titleStart);
+            document.documentElement.style.setProperty('--title-gradient-mid', titleMid);
+            document.documentElement.style.setProperty('--title-gradient-end', titleEnd);
+            
+            document.getElementById('titleStartCode').textContent = titleStart;
+            document.getElementById('titleMidCode').textContent = titleMid;
+            document.getElementById('titleEndCode').textContent = titleEnd;
+            
+            // Level colors
+            const level160Start = document.getElementById('level160Start').value;
+            const level160End = document.getElementById('level160End').value;
+            const level6170Start = document.getElementById('level6170Start').value;
+            const level6170End = document.getElementById('level6170End').value;
+            const level7180Start = document.getElementById('level7180Start').value;
+            const level7180End = document.getElementById('level7180End').value;
+            const level8190Start = document.getElementById('level8190Start').value;
+            const level8190End = document.getElementById('level8190End').value;
+            
+            document.documentElement.style.setProperty('--level-1-60-start', level160Start);
+            document.documentElement.style.setProperty('--level-1-60-end', level160End);
+            document.documentElement.style.setProperty('--level-61-70-start', level6170Start);
+            document.documentElement.style.setProperty('--level-61-70-end', level6170End);
+            document.documentElement.style.setProperty('--level-71-80-start', level7180Start);
+            document.documentElement.style.setProperty('--level-71-80-end', level7180End);
+            document.documentElement.style.setProperty('--level-81-90-start', level8190Start);
+            document.documentElement.style.setProperty('--level-81-90-end', level8190End);
+            
+            document.getElementById('level160StartCode').textContent = level160Start;
+            document.getElementById('level160EndCode').textContent = level160End;
+            document.getElementById('level6170StartCode').textContent = level6170Start;
+            document.getElementById('level6170EndCode').textContent = level6170End;
+            document.getElementById('level7180StartCode').textContent = level7180Start;
+            document.getElementById('level7180EndCode').textContent = level7180End;
+            document.getElementById('level8190StartCode').textContent = level8190Start;
+            document.getElementById('level8190EndCode').textContent = level8190End;
+            
+            saveCustomization();
+            renderGrid();
+        }
+
+        function updateGradient() {
+            const angle = document.getElementById('gradientAngle').value;
+            document.documentElement.style.setProperty('--bg-gradient-angle', angle + 'deg');
+            document.getElementById('angleValue').textContent = angle + '°';
+            saveCustomization();
+        }
+
+        function updateColumnColors() {
+            // Update column backgrounds
+            for (let i = 1; i <= 8; i++) {
+                const color = document.getElementById(`column${i}Bg`).value;
+                const alpha = document.getElementById(`column${i}Alpha`).value / 100;
+                const rgba = hexToRgba(color, alpha);
+                document.documentElement.style.setProperty(`--column-${i}-bg`, rgba);
+            }
+            
+            // Update 50/50 backgrounds
+            for (let i = 1; i <= 8; i++) {
+                const color = document.getElementById(`fiftyfifty${i}Bg`).value;
+                const alpha = document.getElementById(`fiftyfifty${i}Alpha`).value / 100;
+                const rgba = hexToRgba(color, alpha);
+                document.documentElement.style.setProperty(`--fiftyfifty-${i}-bg`, rgba);
+            }
+            
+            saveCustomization();
+        }
+
+        function hexToRgba(hex, alpha) {
+            const r = parseInt(hex.slice(1, 3), 16);
+            const g = parseInt(hex.slice(3, 5), 16);
+            const b = parseInt(hex.slice(5, 7), 16);
+            return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+        }
+
+        function saveCustomization() {
+            const customization = {
+                bgStart: document.getElementById('bgStart').value,
+                bgMid: document.getElementById('bgMid').value,
+                bgEnd: document.getElementById('bgEnd').value,
+                gradientAngle: document.getElementById('gradientAngle').value,
+                titleStart: document.getElementById('titleStart').value,
+                titleMid: document.getElementById('titleMid').value,
+                titleEnd: document.getElementById('titleEnd').value,
+                level160Start: document.getElementById('level160Start').value,
+                level160End: document.getElementById('level160End').value,
+                level6170Start: document.getElementById('level6170Start').value,
+                level6170End: document.getElementById('level6170End').value,
+                level7180Start: document.getElementById('level7180Start').value,
+                level7180End: document.getElementById('level7180End').value,
+                level8190Start: document.getElementById('level8190Start').value,
+                level8190End: document.getElementById('level8190End').value,
+                columns: {},
+                fiftyFifties: {}
+            };
+            
+            for (let i = 1; i <= 8; i++) {
+                customization.columns[i] = {
+                    color: document.getElementById(`column${i}Bg`).value,
+                    alpha: document.getElementById(`column${i}Alpha`).value
+                };
+                customization.fiftyFifties[i] = {
+                    color: document.getElementById(`fiftyfifty${i}Bg`).value,
+                    alpha: document.getElementById(`fiftyfifty${i}Alpha`).value
+                };
+            }
+            
+            localStorage.setItem('customization', JSON.stringify(customization));
+        }
+
+        function loadCustomization() {
+            const saved = localStorage.getItem('customization');
+            if (saved) {
+                const custom = JSON.parse(saved);
+                
+                document.getElementById('bgStart').value = custom.bgStart || '#667eea';
+                document.getElementById('bgMid').value = custom.bgMid || '#764ba2';
+                document.getElementById('bgEnd').value = custom.bgEnd || '#f093fb';
+                document.getElementById('gradientAngle').value = custom.gradientAngle || '135';
+                
+                document.getElementById('titleStart').value = custom.titleStart || '#ff0088';
+                document.getElementById('titleMid').value = custom.titleMid || '#ff66b3';
+                document.getElementById('titleEnd').value = custom.titleEnd || '#ffffff';
+                
+                document.getElementById('level160Start').value = custom.level160Start || '#ffd93d';
+                document.getElementById('level160End').value = custom.level160End || '#ffb347';
+                document.getElementById('level6170Start').value = custom.level6170Start || '#90ee90';
+                document.getElementById('level6170End').value = custom.level6170End || '#66cc66';
+                document.getElementById('level7180Start').value = custom.level7180Start || '#ffb347';
+                document.getElementById('level7180End').value = custom.level7180End || '#ff6b6b';
+                document.getElementById('level8190Start').value = custom.level8190Start || '#ff6b6b';
+                document.getElementById('level8190End').value = custom.level8190End || '#ff3838';
+                
+                // Load column colors
+                for (let i = 1; i <= 8; i++) {
+                    if (custom.columns && custom.columns[i]) {
+                        document.getElementById(`column${i}Bg`).value = custom.columns[i].color || '#ffffff';
+                        document.getElementById(`column${i}Alpha`).value = custom.columns[i].alpha || '50';
+                    }
+                    if (custom.fiftyFifties && custom.fiftyFifties[i]) {
+                        document.getElementById(`fiftyfifty${i}Bg`).value = custom.fiftyFifties[i].color || '#ffffff';
+                        document.getElementById(`fiftyfifty${i}Alpha`).value = custom.fiftyFifties[i].alpha || '50';
+                    }
+                }
+                
+                updateColors();
+                updateGradient();
+                updateColumnColors();
+            }
+            
+            const theme = localStorage.getItem('theme') || 'light';
+            setTheme(theme);
+        }
+
+        function resetColors() {
+            document.getElementById('bgStart').value = '#667eea';
+            document.getElementById('bgMid').value = '#764ba2';
+            document.getElementById('bgEnd').value = '#f093fb';
+            document.getElementById('gradientAngle').value = '135';
+            
+            document.getElementById('titleStart').value = '#ff0088';
+            document.getElementById('titleMid').value = '#ff66b3';
+            document.getElementById('titleEnd').value = '#ffffff';
+            
+            document.getElementById('level160Start').value = '#ffd93d';
+            document.getElementById('level160End').value = '#ffb347';
+            document.getElementById('level6170Start').value = '#90ee90';
+            document.getElementById('level6170End').value = '#66cc66';
+            document.getElementById('level7180Start').value = '#ffb347';
+            document.getElementById('level7180End').value = '#ff6b6b';
+            document.getElementById('level8190Start').value = '#ff6b6b';
+            document.getElementById('level8190End').value = '#ff3838';
+            
+            for (let i = 1; i <= 8; i++) {
+                document.getElementById(`column${i}Bg`).value = '#ffffff';
+                document.getElementById(`column${i}Alpha`).value = '50';
+                document.getElementById(`fiftyfifty${i}Bg`).value = '#ffffff';
+                document.getElementById(`fiftyfifty${i}Alpha`).value = '50';
+            }
+            
+            updateColors();
+            updateGradient();
+            updateColumnColors();
+        }
+
+        function surpriseMe() {
+            const randomColor = () => '#' + Math.floor(Math.random()*16777215).toString(16).padStart(6, '0');
+            
+            document.getElementById('bgStart').value = randomColor();
+            document.getElementById('bgMid').value = randomColor();
+            document.getElementById('bgEnd').value = randomColor();
+            document.getElementById('gradientAngle').value = Math.floor(Math.random() * 360);
+            
+            updateColors();
+            updateGradient();
+        }
+
+        // Import functions
+        function toggleInstructionModal() {
+            const modal = document.getElementById('instructionModal');
+            modal.style.display = modal.style.display === 'flex' ? 'none' : 'flex';
+        }
+
+        function copyPowerShellCommand() {
+            const command = document.getElementById('powerShellCommand').textContent;
+            navigator.clipboard.writeText(command).then(() => {
+                alert('✅ Commande PowerShell copiée dans le presse-papiers !');
+            });
+        }
+
+        async function importFromUrl() {
+            const url = document.getElementById('authKeyInput').value.trim();
+            
+            if (!url) {
+                alert('❌ Veuillez coller une URL valide');
+                return;
+            }
+            
+            if (!url.includes('getGachaLog') || !url.includes('authkey')) {
+                alert('❌ L\'URL ne semble pas valide. Assurez-vous qu\'elle contient "getGachaLog" et "authkey"');
+                return;
+            }
+            
+            alert('🚀 Import en cours... Cette fonctionnalité sera bientôt disponible!\n\nPour l\'instant, vous pouvez ajouter vos personnages manuellement en cliquant sur les emplacements vides.');
+            toggleInstructionModal();
+        }
+
+        // Initialiser
+        loadCustomization();
+        initSampleData();
+        renderGrid();
+    </script>
+</body>
+</html>
